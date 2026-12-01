@@ -1,5 +1,8 @@
 # Portdoc
 
+[![CI](https://github.com/cccklm/portdoc/actions/workflows/ci.yml/badge.svg)](https://github.com/cccklm/portdoc/actions/workflows/ci.yml)
+[![Release](https://github.com/cccklm/portdoc/actions/workflows/release.yml/badge.svg)](https://github.com/cccklm/portdoc/actions/workflows/release.yml)
+
 **Windows 只读端口诊断器。** 查看监听端口、进程、PID、可执行文件路径，以及 Windows 端口转发、Docker 发布端口和 WSL 线索。
 
 不扫描网络，不发起连接，不修改系统配置，不结束进程。默认只枚举监听端口，不输出普通外连记录。
