@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portdoc"
+version = "0.1.0"
+description = "Read-only Windows listening-port diagnostics with process and forwarding details"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Portdoc contributors" }]
+keywords = ["windows", "ports", "diagnostics", "networking", "read-only"]
+classifiers = [
+  "Environment :: Win32 (MS Windows)",
+  "Operating System :: Microsoft :: Windows",
+  "Programming Language :: Python :: 3",
+  "Topic :: System :: Networking :: Monitoring",
+]
+dependencies = []
+
+[project.scripts]
+portdoc = "portdoc.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/cccklm/portdoc"
+Issues = "https://github.com/cccklm/portdoc/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
